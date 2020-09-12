@@ -2,6 +2,8 @@
 # How to use JobService
 JobService creates a number of worker threads that continually picks jobs from a queue and executes them.
 
+[[https://github.com/lidgren/Lidgren.Core/blob/master/docs/jobservice.png|alt=JobService]]
+
 ## Initialization
 
 ```
