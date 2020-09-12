@@ -32,3 +32,5 @@ chrome.Dispose();
 
 In chrome, go to `chrome://tracing/` and drag the resulting `myfile.json` into the browser
 
+[[https://github.com/lidgren/Lidgren.Core/blob/master/docs/jobservice.png|alt=JobService]]
+
